@@ -1,0 +1,6 @@
+{
+  "name": "AccuKnox Cloud Posture Prototype",
+  "description": "Interactive three-screen cloud security posture management prototype demonstrating posture overview, finding investigation, and remediation verification workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
